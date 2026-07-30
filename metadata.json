@@ -1,0 +1,6 @@
+{
+  "name": "First App by Muneer",
+  "description": "Authorized media downloader, file manager, and media player built by Muneer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
